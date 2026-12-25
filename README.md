@@ -46,10 +46,10 @@ If something goes wrong, the game shows you what it was and why it matters. Ever
 
 1. Download `ERP-The-Game-1.0-Windows.zip` from the [releases page](../../releases/latest) and unzip it.
 2. Double-click `ERP The Game.exe`.
-3. Windows may show "Windows protected your PC", because the file has no paid certificate. Click **More info**, then **Run anyway**. If you want to be sure the file is the original one, compare its SHA-256 code with the one on the release page.
+3. Windows may show "Windows protected your PC", because the file has no paid certificate. Click **More info**, then **Run anyway**. If you want to be sure the file is the original one, compare its SHA-256 code with the one on the release page. On Windows 11 computers where Smart App Control is on, that button is missing and the game cannot start.
 4. Start with **Your first day**. Albert shows you around.
 
-You need Windows 10 or 11 (64-bit), a graphics card that supports OpenGL 3.3 and about 150 MB of space.
+You need Windows 10 or 11 (64-bit), 4 GB of memory, graphics with OpenGL 3.3 or Direct3D 11 (most computers from about 2012 on) and about 150 MB of space. There is no version for Mac, Linux or phones. On a slow computer the game lowers its graphics by itself.
 
 | Key | |
 |---|---|
